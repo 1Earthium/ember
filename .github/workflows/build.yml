@@ -7,6 +7,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
+          New-Item -ItemType Directory -Force src
+          Move-Item main.rs, chrome.html, home.html src -Force
+      - run: |
           echo "LIBCLANG_PATH=C:\Program Files\LLVM\bin" >> $env:GITHUB_ENV
           echo "C:\Program Files\LLVM\bin" >> $env:GITHUB_PATH
           choco install nasm -y
