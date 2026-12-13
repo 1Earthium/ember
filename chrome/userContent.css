@@ -1,4 +1,0 @@
-@-moz-document url("about:newtab"), url("about:home"), url("about:privatebrowsing"){
- body{background:radial-gradient(rgba(255,120,120,.2) 1px,transparent 1.5px) 0 0/12px 12px,
-  radial-gradient(90% 60% at 50% 100%,#9a1014,#0a0a0b 75%) fixed #0a0a0b!important;color:#f2f2f2!important}
-}
