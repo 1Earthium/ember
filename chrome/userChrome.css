@@ -1,0 +1,26 @@
+:root{--red:#ff1f25;--bg:#0a0a0b;--panel:#1a1a1b;--text:#f2f2f2;
+ --toolbar-bgcolor:var(--panel)!important;--toolbar-color:var(--text)!important;--lwt-accent-color:var(--bg)!important}
+#navigator-toolbox{background:radial-gradient(rgba(255,120,120,.22) 1px,transparent 1.5px) 0 0/10px 10px,
+ radial-gradient(120% 140% at 50% 0,#6d0d10,var(--bg) 75%)!important;border:0!important}
+#TabsToolbar{background:transparent!important;padding-top:8px!important;--tab-min-height:40px!important}
+.tabbrowser-tab{padding-inline:10px!important;overflow:visible!important}
+.tab-background{margin-block:0!important;border-radius:16px 16px 0 0!important;box-shadow:none!important;outline:0!important;overflow:visible!important}
+.tab-background:is([selected],[multiselected]){background:var(--panel)!important}
+.tab-background[selected]::before,.tab-background[selected]::after{content:"";position:absolute;bottom:0;width:16px;height:16px}
+.tab-background[selected]::before{left:-16px;background:radial-gradient(circle at 0 0,transparent 16px,var(--panel) 16.5px)}
+.tab-background[selected]::after{right:-16px;background:radial-gradient(circle at 100% 0,transparent 16px,var(--panel) 16.5px)}
+.tab-label{color:var(--text)!important}
+#nav-bar{background:var(--panel)!important;border:0!important;padding:8px!important}
+#urlbar-background,.urlbar-background{background:var(--bg)!important;border:1px solid transparent!important;border-radius:999px!important}
+#urlbar[focused] #urlbar-background,#urlbar[focused] .urlbar-background{border-color:var(--red)!important;box-shadow:0 0 14px #ff1f2566!important}
+#urlbar{color:var(--text)!important}
+#firefox-view-button,#alltabs-button{display:none!important}
+/* window buttons: three red dots on the left */
+.titlebar-buttonbox-container{order:-1!important;align-items:center!important}
+.titlebar-buttonbox{align-items:center!important;padding-inline:12px!important;gap:8px}
+.titlebar-button{appearance:none!important;width:13px!important;height:13px!important;min-width:0!important;padding:0!important;border-radius:50%!important;background:#ff1414!important}
+.titlebar-button>*{display:none!important}
+.titlebar-max,.titlebar-restore{background:#ff3b3f!important}
+.titlebar-min{background:#ff6b6e!important}
+.titlebar-close{order:-2}.titlebar-min{order:-1}
+.titlebar-button:hover{box-shadow:0 0 8px var(--red)}
