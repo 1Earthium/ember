@@ -1,0 +1,4 @@
+[target.x86_64-pc-windows-msvc]
+linker = "lld-link.exe"
+[env]
+RUSTC_BOOTSTRAP = "crown,script,script_webgpu,script_bindings,style_tests,mozjs,mozjs_sys"

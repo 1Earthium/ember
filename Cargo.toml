@@ -1,0 +1,10 @@
+[package]
+name = "ember"
+version = "0.1.0"
+edition = "2024"
+[dependencies]
+servo = "=0.7.0"
+winit = "0.30.13"
+url = "2.5"
+euclid = "0.22"
+rustls = { version = "0.23", features = ["aws-lc-rs"] }
